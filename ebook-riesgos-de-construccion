@@ -1,0 +1,25 @@
+#Autor; jorget_nauc
+# Programa para calcular la calificación de riesgo de un factor
+# Creado para el eBook "Estrategias de Gestión de Riesgos"
+
+# 1. Definir las variables
+probabilidad = 4  # Nivel de probabilidad (ej. de 1 a 5)
+impacto = 5       # Nivel de impacto (ej. de 1 a 5)
+
+# 2. Realizar el cálculo
+calificacion_de_riesgo = probabilidad * impacto
+
+# 3. Mostrar el resultado al usuario
+print("--- Calculadora de Riesgo ---")
+print(f"Probabilidad del riesgo: {probabilidad}")
+print(f"Impacto del riesgo: {impacto}")
+print("----------------------------")
+print(f"La calificación total del riesgo es: {calificacion_de_riesgo}")
+
+# 4. Interpretación del resultado
+if calificacion_de_riesgo >= 15:
+    print("\nEste es un riesgo de ALTA prioridad. Requiere atención inmediata.")
+elif calificacion_de_riesgo >= 8:
+    print("\nEste es un riesgo de prioridad MEDIA. Debe ser monitoreado de cerca.")
+else:
+    print("\nEste es un riesgo de BAJA prioridad. No requiere acción inmediata.")
